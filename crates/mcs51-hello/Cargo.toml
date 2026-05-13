@@ -1,0 +1,20 @@
+[package]
+name = "mcs51-hello"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "mcs51_hello"
+path = "src/main.rs"
+
+[dependencies]
+mcs51-rt = { path = "../mcs51-rt" }
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true

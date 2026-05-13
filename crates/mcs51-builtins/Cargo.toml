@@ -1,0 +1,14 @@
+[package]
+name = "mcs51-builtins"
+version = "0.1.0"
+edition = "2021"
+description = "Software arithmetic builtins for MCS-51 — __mulhi3, __udivhi3, __ashlhi3, etc."
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "mcs51_builtins"
+
+[dependencies]
+
+[dev-dependencies]
+proptest = "1"

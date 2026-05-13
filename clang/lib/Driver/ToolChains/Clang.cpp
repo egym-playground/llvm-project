@@ -1229,6 +1229,7 @@ static bool isSignedCharDefault(const llvm::Triple &Triple) {
 
   case llvm::Triple::csky:
   case llvm::Triple::hexagon:
+  case llvm::Triple::mcs51:
   case llvm::Triple::msp430:
   case llvm::Triple::ppcle:
   case llvm::Triple::ppc64le:

@@ -224,6 +224,9 @@ createTargetCodeGenInfo(CodeGenModule &CGM) {
   case llvm::Triple::nvptx64:
     return createNVPTXTargetCodeGenInfo(CGM);
 
+  case llvm::Triple::mcs51:
+    return createMCS51TargetCodeGenInfo(CGM);
+
   case llvm::Triple::msp430:
     return createMSP430TargetCodeGenInfo(CGM);
 
