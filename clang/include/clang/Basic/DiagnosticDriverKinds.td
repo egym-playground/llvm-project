@@ -793,6 +793,10 @@ def warn_drv_msp430_hwmult_unsupported : Warning<
 def warn_drv_msp430_hwmult_mismatch : Warning<
   "the given MCU supports %0 hardware multiply, but '-mhwmult' is set to %1">,
    InGroup<InvalidCommandLineArgument>;
+def warn_drv_mcs51_sdcc_not_found : Warning<
+  "SDCC installation not found; install SDCC or set SDCC_HOME">,
+  InGroup<InvalidCommandLineArgument>;
+
 def warn_drv_msp430_hwmult_no_device : Warning<
   "no MCU device specified, but '-mhwmult' is set to 'auto', assuming no "
   "hardware multiply; use '-mmcu' to specify an MSP430 device, or '-mhwmult' "

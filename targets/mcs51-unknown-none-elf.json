@@ -1,0 +1,14 @@
+{
+  "arch": "mcs51",
+  "atomic-cas": false,
+  "data-layout": "e-m:e-p:16:8-i8:8-i16:8-i32:8-i64:8-f32:8-f64:8-n8:16-a:8",
+  "eh-frame-header": false,
+  "exe-suffix": ".ihx",
+  "linker-flavor": "ld.lld",
+  "llvm-target": "mcs51-unknown-none-elf",
+  "max-atomic-width": 8,
+  "panic-strategy": "abort",
+  "relocation-model": "static",
+  "target-c-int-width": 16,
+  "target-pointer-width": 16
+}

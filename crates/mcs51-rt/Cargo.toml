@@ -1,0 +1,20 @@
+[package]
+name = "mcs51-rt"
+version = "0.1.0"
+edition = "2021"
+description = "Bare-metal runtime for MCS-51 (8051) processors — experimental LLVM backend prototype"
+license = "MIT OR Apache-2.0"
+
+[lib]
+name = "mcs51_rt"
+
+[dependencies]
+
+[profile.dev]
+panic = "abort"
+opt-level = "s"
+
+[profile.release]
+panic = "abort"
+opt-level = "s"
+lto = true

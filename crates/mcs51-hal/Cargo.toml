@@ -1,0 +1,19 @@
+[package]
+name = "mcs51-hal"
+version = "0.1.0"
+edition = "2021"
+description = "Hardware Abstraction Layer for MCS51 (8051) microcontrollers"
+
+[dependencies]
+mcs51-rt = { path = "../mcs51-rt" }
+
+[dev-dependencies]
+# none yet
+
+[features]
+default = ["c8051f410"]
+c8051f410 = []
+
+[[example]]
+name = "blink"
+required-features = ["c8051f410"]

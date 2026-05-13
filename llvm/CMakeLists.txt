@@ -577,6 +577,7 @@ set(LLVM_ALL_TARGETS
   Hexagon
   Lanai
   LoongArch
+  MCS51
   Mips
   MSP430
   NVPTX
