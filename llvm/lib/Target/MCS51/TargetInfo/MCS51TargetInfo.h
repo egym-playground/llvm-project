@@ -1,0 +1,10 @@
+#ifndef LLVM_LIB_TARGET_MCS51_TARGETINFO_MCS51TARGETINFO_H
+#define LLVM_LIB_TARGET_MCS51_TARGETINFO_MCS51TARGETINFO_H
+
+#include "llvm/MC/TargetRegistry.h"
+
+namespace llvm {
+Target &getTheMCS51Target();
+} // namespace llvm
+
+#endif // LLVM_LIB_TARGET_MCS51_TARGETINFO_MCS51TARGETINFO_H

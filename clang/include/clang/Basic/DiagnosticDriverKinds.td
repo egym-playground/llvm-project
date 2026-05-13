@@ -699,6 +699,10 @@ def warn_drv_msp430_hwmult_no_device : Warning<
   "to set the hardware multiply type explicitly">,
   InGroup<InvalidCommandLineArgument>;
 
+def warn_drv_mcs51_sdcc_not_found : Warning<
+  "SDCC installation not found; install SDCC or set SDCC_HOME">,
+  InGroup<InvalidCommandLineArgument>;
+
 def warn_drv_libstdcxx_not_found : Warning<
   "include path for libstdc++ headers not found; pass '-stdlib=libc++' on the "
   "command line to use the libc++ standard library instead">,

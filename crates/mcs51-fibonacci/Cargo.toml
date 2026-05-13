@@ -1,0 +1,13 @@
+[package]
+name = "mcs51-fibonacci"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "mcs51_fibonacci"
+crate-type = ["staticlib"]
+
+[profile.release]
+opt-level = "s"
+panic = "abort"
+lto = true
